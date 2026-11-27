@@ -110,4 +110,9 @@ with gr.Blocks(title="Corrosion Detection") as demo:
     )
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(
+        server_name="0.0.0.0",  # Allows access from other devices on your Wi-Fi / LAN
+        server_port=7860,       # Fixed port for easy local network access
+        share=True,             # Creates a public *.gradio.live link anyone can click
+        inbrowser=True,         # Automatically opens the app in your browser on launch
+    )
