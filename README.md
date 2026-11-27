@@ -51,7 +51,7 @@ A **PyTorch** and **Gradio** web application for surface corrosion segmentation 
 ## 🚀 Full Setup Instructions
 
 ### 1. Clone the Repository
-Clone `https://github.com/rafiulzahid/Corrosion_Detection.git` and enter the `Corrosion_Detection` folder.
+Clone and enter the folder.
 
 ### 2. Create and Activate a Virtual Environment
 Create a virtual environment named `.venv` using `python3 -m venv .venv`, then activate it (`source .venv/bin/activate` on Linux/macOS, or `.venv\Scripts\Activate.ps1` on Windows PowerShell). If your Linux system reports an externally managed environment or missing `venv` module, install `python3-venv` and `python3-full` first.
