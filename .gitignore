@@ -1,0 +1,21 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Model weights & large artifacts (keep Model/ dir if needed, ignore weights)
+Model/*.pth
+Model/*.pt
+Model/*.onnx
+*.pth
+*.pt
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
